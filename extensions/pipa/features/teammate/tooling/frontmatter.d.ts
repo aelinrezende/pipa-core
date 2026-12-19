@@ -11,6 +11,6 @@ export declare class TeammateFrontmatter {
      * Lista o frontmatter de todos os teammates disponíveis.
      * @returns Lista de colegas disponíveis (nome + descrição).
      */
-    list(): Partial<MapIterator<Frontmatter>>;
+    list(): string;
 }
 //# sourceMappingURL=frontmatter.d.ts.map
